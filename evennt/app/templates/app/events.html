@@ -1,0 +1,50 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Registration</title>
+    <link rel="stylesheet" href="{% static 'app/style.css' %}">
+</head>
+<body>
+
+    <nav>
+        <h2>Eventify</h2>
+        <a href="{% url 'home' %}">Home</a>
+    </nav>
+
+    <div class="form-container">
+        <h1>Event Registration</h1>
+        <p>Fill in your details to register for an event.</p>
+
+        <form method="POST" id="registrationForm">
+            {% csrf_token %}
+
+            <label>Full Name</label>
+            <input type="text" name="name" placeholder="Enter your name" required>
+
+            <label>Email Address</label>
+            <input type="email" name="email" placeholder="Enter your email" required>
+
+            <label>Phone Number</label>
+            <input type="tel" name="phone" placeholder="Enter your phone number"
+                   pattern="[0-9]{10}" required>
+
+            <label>Select Event</label>
+            <select name="event" required>
+                <option value="">Choose an event</option>
+                <option value="Technical Workshop">Technical Workshop</option>
+                <option value="Coding Competition">Coding Competition</option>
+                <option value="Web Development Seminar">Web Development Seminar</option>
+                <option value="Cultural Fest">Cultural Fest</option>
+            </select>
+
+            <button type="submit" class="btn">Submit Registration</button>
+        </form>
+    </div>
+
+    <script src="{% static 'app/script.js' %}"></script>
+</body>
+</html>

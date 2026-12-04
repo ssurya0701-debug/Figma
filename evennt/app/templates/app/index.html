@@ -1,0 +1,58 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eventify - Home</title>
+    <link rel="stylesheet" href="{% static 'app/style.css' %}">
+</head>
+<body>
+
+    <nav>
+        <h2>Eventify</h2>
+        <div>
+            <a href="{% url 'home' %}">Home</a>
+            <a href="{% url 'events' %}">Register</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <h1>Discover. Connect. Celebrate.</h1>
+        <p>Join exciting events and create unforgettable memories.</p>
+        <a href="{% url 'events' %}" class="btn">Register Now</a>
+    </section>
+
+    <section class="about">
+        <h2>Welcome to Eventify</h2>
+        <p>
+            Eventify is an online event registration platform.
+            Explore events, register easily and be part of amazing experiences.
+        </p>
+    </section>
+
+    <section class="features">
+        <div class="feature">
+            <h3>Easy Registration</h3>
+            <p>Register for your favourite events in a few steps.</p>
+        </div>
+
+        <div class="feature">
+            <h3>Multiple Events</h3>
+            <p>Explore different events and activities.</p>
+        </div>
+
+        <div class="feature">
+            <h3>Quick Confirmation</h3>
+            <p>Get a confirmation after successful registration.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Eventify. All Rights Reserved.</p>
+    </footer>
+
+    <script src="{% static 'app/script.js' %}"></script>
+</body>
+</html>
