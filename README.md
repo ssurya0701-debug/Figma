@@ -33,6 +33,7 @@ Step 7:
 Select the specific frame while generating code using Anima plugin.
 
 CODE:
-OUTPUT:
+OUTPUT:<img width="1600" height="776" alt="WhatsApp Image 2026-12-04 at 10 16 42 PM" src="https://github.com/user-attachments/assets/bbc9f1e8-b716-45a8-b735-33f54cd35cc5" />
+
 RESULT:
 The program to design, develop and deploy a web application for event registration using Figma UI tool is completed successfully.
